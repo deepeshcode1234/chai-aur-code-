@@ -5,8 +5,7 @@ let twoSum = function (num, target) {
 
         for (let j = i + 1; j < num.length; j++) {
 
-        
-if()
+            if (num[i] + num[j] === target) {
 
             }
         }
